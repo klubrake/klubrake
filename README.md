@@ -22,7 +22,7 @@ My background is conversation design and product writing (Lowe's voice and SMS e
 
 - **The problem:** the API keys page answered "which models can this key call?" with raw `provider:*` chips, said nothing about whether a key's traffic had a backup, and gave org admins no way to manage their team's keys. The Edit dialog read as a priority order when it was really an allow-list.
 - **What I did:** redesigned Keys and Routing around what each key actually sends, and specified it as issues with design frames and acceptance criteria ([#71](https://github.com/njbrake/otari/issues/71), [#72](https://github.com/njbrake/otari/issues/72)). I then built it: [#73](https://github.com/njbrake/otari/pull/73), [#76](https://github.com/njbrake/otari/pull/76), [#82](https://github.com/njbrake/otari/pull/82), [#83](https://github.com/njbrake/otari/pull/83).
-- **Earlier redesigns:** Activity, Usage and Overview. I designed them and opened the PRs, and Nate implemented them from those designs ([#22](https://github.com/njbrake/otari/pull/22), [#39](https://github.com/njbrake/otari/pull/39), [#41](https://github.com/njbrake/otari/pull/41)).
+- **Earlier redesigns:** Activity, Usage and Overview. I designed them and opened the PRs, and Nathan implemented them from those designs ([#22](https://github.com/njbrake/otari/pull/22), [#39](https://github.com/njbrake/otari/pull/39), [#41](https://github.com/njbrake/otari/pull/41)).
 
 All credit for Otari itself goes to the Mozilla.ai team and [@njbrake](https://github.com/njbrake). This is the UI/UX layer I contributed.
 
